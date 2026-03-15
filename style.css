@@ -1,0 +1,103 @@
+body {
+	background-color: #263B6A;
+	color: rgb(50, 50, 50 );
+	font-family: Times, serif;
+}
+
+h1, h2 {
+	color: #263B6A;
+	letter-spacing: 0.05px;
+}
+
+h1 {
+	font-size: 3rem;
+	font-family: 'Playfair Display', 'Georgia';
+	font-weight: 700;
+	text-transform: uppercase;
+}
+h2 {
+	font-size: 2rem;
+	font-family: "Lora", serif;
+	font-weight: 300;
+}
+a {
+	text-decoration: underline ;
+	color: rgb(1, 68, 33) ;
+	font-weight: bold;
+}
+a:hover {
+	color: #4B7F52;
+}
+
+.container {
+	width: 900px;	
+	margin: 40px auto;
+}
+
+@media (max-width: 500px) {
+  .container {
+  	width: 400px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+  	width: 600px;
+  }
+}
+.card { 
+	background: #D1D3D5;  
+	padding: 30px;
+	margin: 20px 0;
+	border-radius: 8px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+	text-align: center;
+}
+.img-circle { 
+	border-radius: 50%;
+}
+#main-title {
+	text-decoration: underline;
+}
+
+#introduction { 
+	text-align: center;
+
+}
+
+#introduction p { 
+	margin-bottom: 40px;
+
+}
+
+.btn-khaki {
+	background-color: rgb(1, 68, 33);
+	color: white;
+	padding: 15px 20px;
+	border-radius: 8px;
+}
+
+.btn-khaki:hover {
+	background-color: #4B7F52;
+	color: white;
+}
+
+.list-inline {
+	list-style: none;
+	padding: 0px;
+}
+
+.list-inline li  {
+	display: inline;
+	padding: 10px;
+
+}
+
+.list-inline i {
+	font-size: 50px;
+}
+
+
+
+
+
